@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Allen Gamble</title>
+<meta name="claude:search" content="A minimal one-page personal website for a product leader and software engineer. Black type on white with very large headings, a portrait photo, experience, company and its link, projects, talks and writing with links, education and a contact section. Also called a personal homepage, portfolio or professional bio site.">
+<meta name="description" content="Michael Allen Gamble is a hands-on product leader and software engineer building AI, developer and SaaS platforms and the partner ecosystems that drive their adoption.">
+<meta property="og:title" content="Michael Allen Gamble">
+<meta property="og:description" content="Product leader and software engineer. AI, developer platforms and SaaS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://michaelallengamble.com/">
+<meta property="og:image" content="https://michaelallengamble.com/michael-gamble.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23fff' text-anchor='middle'%3EMG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#4a4a4a;--line:#e3e3e3;--blue:#0040ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+a:hover{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.03em;margin:0}
+p{margin:0 0 16px;max-width:64ch}
+ul{margin:0;padding:0;list-style:none}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+section+section{border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(40px,6vw,80px);margin-bottom:clamp(28px,4vw,56px)}
+
+header{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+nav{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px)}
+nav b{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em}
+nav div{display:flex;flex-wrap:wrap;gap:0 22px}
+nav div a{text-decoration:none;font-weight:500;padding:10px 0;font-size:16px}
+@media(max-width:600px){nav{padding-block:10px}nav b{font-size:18px}nav div{gap:0 16px}nav div a{font-size:15px;padding:6px 0}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(48px,8.2vw,112px);letter-spacing:-.045em}
+.hero .role{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(24px,2.8vw,36px);line-height:1.15;letter-spacing:-.02em;margin:24px 0 16px}
+.hero .lede{font-size:clamp(18px,1.6vw,21px);color:var(--soft);margin:0 0 34px;max-width:46ch}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:#000;color:#fff;font-weight:600;text-decoration:none}
+.btn.line{background:#fff;color:#000;box-shadow:inset 0 0 0 2px #000}
+.btn:hover{background:var(--blue);color:#fff;box-shadow:none}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{max-width:440px}}
+
+.job{padding:clamp(22px,2.8vw,36px) 0;border-top:1px solid var(--line)}
+.job>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 32px}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job h3{font-size:clamp(30px,4.4vw,60px)}
+.job .d{color:var(--soft);font-size:clamp(16px,1.4vw,19px);font-weight:500;white-space:nowrap}
+
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px)}
+.co h3{font-size:clamp(56px,10vw,136px);letter-spacing:-.045em;margin-bottom:20px}
+.co a{font-size:clamp(20px,2vw,26px);font-weight:600}
+.proj article{border-top:4px solid #000;padding-top:20px;display:flex;flex-direction:column}
+.proj h3{font-size:clamp(30px,3.4vw,44px);margin-bottom:6px}
+.proj .k{font-weight:600;margin-bottom:12px}
+.proj p{color:var(--soft)}
+.proj a.more{margin-top:auto;font-weight:600}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+
+.media li{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:6px 40px;padding:clamp(18px,2.2vw,28px) 0;border-top:1px solid var(--line);align-items:baseline}
+.media li:last-child{border-bottom:1px solid var(--line)}
+.media .k{font-weight:600;color:var(--soft);font-size:16px}
+.media .x{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(21px,2.2vw,28px);line-height:1.2;letter-spacing:-.015em}
+.media .x a{text-decoration:none;background:linear-gradient(#000,#000) 0 100%/100% 2px no-repeat;padding-bottom:2px}
+.media .x a:hover{color:var(--blue);background-image:linear-gradient(var(--blue),var(--blue))}
+.media .s{display:block;font-family:Inter,sans-serif;font-weight:400;font-size:16px;color:var(--soft);letter-spacing:0;margin-top:6px}
+@media(max-width:640px){.media li{grid-template-columns:minmax(0,1fr)}}
+
+.edu{max-width:760px}
+.edu b{display:block;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;line-height:1.1;margin-bottom:6px}
+.edu p{color:var(--soft);margin:0}
+
+.contact{background:#000;color:#fff;border-top:0}
+.contact h2{font-size:clamp(56px,10vw,140px);margin-bottom:40px;letter-spacing:-.045em}
+.contact .btn{background:#fff;color:#000}
+.contact .btn:hover{background:var(--blue);color:#fff}
+footer{background:#000;color:#aaa;font-size:15px;border-top:1px solid #222;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <b>Michael Allen Gamble</b>
+    <div><a href="#experience">Experience</a><a href="#company">Company</a><a href="#projects">Projects</a><a href="#ideas">Talks and writing</a><a href="#contact">Contact</a></div>
+  </nav>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Michael Allen Gamble</h1>
+      <p class="role">Product leader and software engineer. AI, developer platforms and SaaS.</p>
+      <p class="lede">For more than a decade I've built AI, developer and SaaS platforms, and the partner ecosystems that get them adopted.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.linkedin.com/in/michaelgamble">Connect on LinkedIn</a>
+        <a class="btn line" href="#ideas">Talks and writing</a>
+      </div>
+    </div>
+    <img src="michael-gamble.jpg" width="768" height="768" alt="Portrait of Michael Allen Gamble">
+  </div>
+</section>
+
+<section class="band sec" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="job">
+      <div><h3>Arm</h3><div class="d">Sept 2024 to present</div></div>
+    </div>
+    <div class="job">
+      <div><h3>TDK (Qeexo)</h3><div class="d">Aug 2021 to Sept 2024</div></div>
+    </div>
+    <div class="job">
+      <div><h3>Media Science International</h3><div class="d">Oct 2014 to Aug 2021</div></div>
+    </div>
+    <div class="job">
+      <div><h3>RHS Partners</h3><div class="d">2012 to 2014</div></div>
+    </div>
+    <div class="job">
+      <div><h3>H.E.L.P. Engineering</h3><div class="d">2008 to 2012</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="company">
+  <div class="wrap">
+    <h2>Company</h2>
+    <div class="co">
+      <h3>Polygentic</h3>
+      <a href="https://polygentic.com">polygentic.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj">
+      <article>
+        <h3>Bijoux</h3>
+        <div class="k">PaaS for on-demand childcare</div>
+        <a class="more" href="https://bijoux.app">bijoux.app</a>
+      </article>
+      <article>
+        <h3>Down the Line</h3>
+        <div class="k" id="dtl-status">One-tap surf game</div>
+        <a class="more" href="https://downthelinegame.com">downthelinegame.com</a>
+      </article>
+      <article>
+        <h3>StudioCDN</h3>
+        <div class="k">Enterprise watermarked media delivery</div>
+        <a class="more" href="https://studiocdn.com">studiocdn.com</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="ideas">
+  <div class="wrap">
+    <h2>Talks and writing</h2>
+    <ul class="media">
+      <li><span class="k">Microsoft Build 2026</span><span class="x"><a href="https://build.microsoft.com/en-US/sessions/LTGSP479">Automate Windows on Arm migrations with AI-assisted specs</a><span class="s">Talk, with Microsoft and GitHub</span></span></li>
+      <li><span class="k">GitHub Universe 2026</span><span class="x"><a href="https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1784656126978001BgB0">Arm native environments for agentic development</a><span class="s">Talk, with GitHub</span></span></li>
+      <li><span class="k">Arm webinar</span><span class="x"><a href="https://www.youtube.com/watch?v=x_oDnlw2PE4">Arm AppReady webinar with Maxon and Microsoft</a><span class="s">Is your Windows app ready for the Arm PC moment?</span></span></li>
+      <li><span class="k">Arm blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/laptops-and-desktops-blog/posts/building-a-woa-porting-agent-for-python-wheels">Building a Windows on Arm porting agent for Python wheels</a><span class="s">An AI-assisted workflow for porting Python packages to Windows on Arm</span></span></li>
+      <li><span class="k">Arm AI blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/ai-blog/posts/how-efficient-on-device-ai-can-make-smart-glasses-more-wearable">How efficient on-device AI can make smart glasses more wearable</a></span></li>
+      <li><span class="k">Microwaves &amp; RF</span><span class="x"><a href="https://www.mwrf.com/technologies/embedded/iot/article/55297002/tdk-sensei-11-myths-about-machine-learning-at-the-edge">11 myths about machine learning at the edge</a><span class="s">Article, from my time at TDK SensEI</span></span></li>
+      <li><span class="k">Medium</span><span class="x"><a href="https://medium.com/@michael_gamble/producing-code-7b61fffc1868">Producing Code</a><span class="s">On music, software, and spec-driven development with AI</span></span></li>
+      <li><span class="k">Arm Newsroom</span><span class="x"><a href="https://newsroom.arm.com/blog/edge-ai-development-automation">How to automate end-to-end ML for edge devices</a><span class="s">How TDK Qeexo automated machine learning for embedded devices</span></span></li>
+      <li><span class="k">Edge AI Foundation</span><span class="x"><a href="https://www.youtube.com/watch?v=qo0JTM6gaIE">tinyML AutoML tutorial with Qeexo</a><span class="s">Video tutorial</span></span></li>
+      <li><span class="k">Embedded World</span><span class="x">Roundtable panelist<span class="s">With leaders from GitHub, Alif Semiconductor and Arm</span></span></li>
+      <li><span class="k">Technology Week, Tokyo</span><span class="x">TDK AI Digital Transformation Strategy for Manufacturing<span class="s">Presenter</span></span></li>
+      <li><span class="k">Advisory</span><span class="x">Digital Watermarking Alliance<span class="s">Advisor on digital watermarking for AI</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><b>Wayne State University</b><p>Detroit, Michigan</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk.</h2>
+    <a class="btn" href="https://www.linkedin.com/in/michaelgamble">Connect on LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap"><span>© <span id="yr">2026</span> Polygentic, Inc</span>
+</footer>
+
+<script>
+{
+  const now = new Date();
+  document.getElementById('yr').textContent = now.getFullYear();
+}
+</script>
+</body>
+</html>
