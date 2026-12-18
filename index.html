@@ -67,11 +67,16 @@ nav div a{text-decoration:none;font-weight:500;padding:10px 0;font-size:16px}
 .chip::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.chip::before{animation:none}}
+.adv{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:6px 40px;align-items:baseline;margin-top:clamp(40px,5vw,72px);padding-top:clamp(18px,2.2vw,28px);border-top:4px solid #000}
+.adv .k{font-weight:600;color:var(--soft);font-size:16px}
+.adv h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;margin-bottom:6px}
+.adv p{color:var(--soft);margin:0}
+@media(max-width:640px){.adv{grid-template-columns:minmax(0,1fr)}}
 
 .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px)}
-.co h3{font-size:clamp(56px,10vw,136px);letter-spacing:-.045em;margin-bottom:20px}
+.co{margin:calc(clamp(28px,4vw,56px)*-.5) 0 clamp(32px,4vw,56px)}
 .co a{font-size:clamp(20px,2vw,26px);font-weight:600}
-.co .links{display:flex;flex-wrap:wrap;gap:10px 40px}
+.co.links{display:flex;flex-wrap:wrap;gap:10px 40px}
 .proj article{border-top:4px solid #000;padding-top:20px;display:flex;flex-direction:column}
 .proj h3{font-size:clamp(30px,3.4vw,44px);margin-bottom:6px}
 .proj .k{font-weight:600;margin-bottom:12px}
@@ -105,7 +110,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <header>
   <nav aria-label="Main">
     <b>Michael Allen Gamble</b>
-    <div><a href="#experience">Experience</a><a href="#company">Company</a><a href="#projects">Projects</a><a href="#ideas">Talks and writing</a><a href="#contact">Contact</a></div>
+    <div><a href="#ideas">Talks and writing</a><a href="#experience">Experience</a><a href="#polygentic">Polygentic</a><a href="#contact">Contact</a></div>
   </nav>
 </header>
 
@@ -122,6 +127,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </div>
     </div>
     <img src="michael-gamble.jpg" width="768" height="768" alt="Portrait of Michael Allen Gamble">
+  </div>
+</section>
+
+<section class="band sec" id="ideas">
+  <div class="wrap">
+    <h2>Talks and writing</h2>
+    <ul class="media">
+      <li><span class="k">Microsoft Build 2026</span><span class="x"><a href="https://build.microsoft.com/en-US/sessions/LTGSP479">Automate Windows on Arm migrations with AI-assisted specs</a><span class="s">Talk, with Microsoft and GitHub</span></span></li>
+      <li><span class="k">GitHub Universe 2026</span><span class="x"><a href="https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1784656126978001BgB0">Arm native environments for agentic development</a><span class="s">Talk, with GitHub</span></span></li>
+      <li><span class="k">Arm webinar</span><span class="x"><a href="https://www.youtube.com/watch?v=x_oDnlw2PE4">Arm AppReady webinar with Maxon and Microsoft</a><span class="s">Is your Windows app ready for the Arm PC moment?</span></span></li>
+      <li><span class="k">Arm blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/laptops-and-desktops-blog/posts/building-a-woa-porting-agent-for-python-wheels">Building a Windows on Arm porting agent for Python wheels</a><span class="s">An AI-assisted workflow for porting Python packages to Windows on Arm</span></span></li>
+      <li><span class="k">Arm AI blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/ai-blog/posts/how-efficient-on-device-ai-can-make-smart-glasses-more-wearable">How efficient on-device AI can make smart glasses more wearable</a></span></li>
+      <li><span class="k">Microwaves &amp; RF</span><span class="x"><a href="https://www.mwrf.com/technologies/embedded/iot/article/55297002/tdk-sensei-11-myths-about-machine-learning-at-the-edge">11 myths about machine learning at the edge</a><span class="s">Article, from my time at TDK SensEI</span></span></li>
+      <li><span class="k">Medium</span><span class="x"><a href="https://medium.com/@michael_gamble/producing-code-7b61fffc1868">Producing Code</a><span class="s">On music, software, and spec-driven development with AI</span></span></li>
+      <li><span class="k">Arm Newsroom</span><span class="x"><a href="https://newsroom.arm.com/blog/edge-ai-development-automation">How to automate end-to-end ML for edge devices</a><span class="s">How TDK Qeexo automated machine learning for embedded devices</span></span></li>
+      <li><span class="k">Edge AI Foundation</span><span class="x"><a href="https://www.youtube.com/watch?v=qo0JTM6gaIE">tinyML AutoML tutorial with Qeexo</a><span class="s">Video tutorial</span></span></li>
+      <li><span class="k">Embedded World</span><span class="x">Roundtable panelist<span class="s">With leaders from GitHub, Alif Semiconductor and Arm</span></span></li>
+      <li><span class="k">Technology Week, Tokyo</span><span class="x">TDK AI Digital Transformation Strategy for Manufacturing<span class="s">Presenter</span></span></li>
+    </ul>
   </div>
 </section>
 
@@ -145,22 +169,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <div><h3>H.E.L.P. Engineering</h3></div>
     </div>
     </div>
-  </div>
-</section>
-
-<section class="band sec" id="company">
-  <div class="wrap">
-    <h2>Company</h2>
-    <div class="co">
-      <h3>Polygentic</h3>
-      <div class="links"><a href="https://polygentic.com">polygentic.com</a><a href="https://github.com/polygentic">GitHub: @polygentic</a></div>
+    <div class="adv">
+      <span class="k">Advisory</span>
+      <div><h3>Digital Watermarking Alliance</h3><p>Advisor on digital watermarking for AI</p></div>
     </div>
   </div>
 </section>
 
-<section class="band sec" id="projects">
+<section class="band sec" id="polygentic">
   <div class="wrap">
-    <h2>Projects</h2>
+    <h2>Polygentic</h2>
+    <div class="co links"><a href="https://polygentic.com">polygentic.com</a><a href="https://github.com/polygentic">GitHub: @polygentic</a></div>
     <div class="proj">
       <article>
         <h3>Bijoux</h3>
@@ -178,26 +197,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <a class="more" href="https://studiocdn.com">studiocdn.com</a>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="band sec" id="ideas">
-  <div class="wrap">
-    <h2>Talks and writing</h2>
-    <ul class="media">
-      <li><span class="k">Microsoft Build 2026</span><span class="x"><a href="https://build.microsoft.com/en-US/sessions/LTGSP479">Automate Windows on Arm migrations with AI-assisted specs</a><span class="s">Talk, with Microsoft and GitHub</span></span></li>
-      <li><span class="k">GitHub Universe 2026</span><span class="x"><a href="https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog/session/1784656126978001BgB0">Arm native environments for agentic development</a><span class="s">Talk, with GitHub</span></span></li>
-      <li><span class="k">Arm webinar</span><span class="x"><a href="https://www.youtube.com/watch?v=x_oDnlw2PE4">Arm AppReady webinar with Maxon and Microsoft</a><span class="s">Is your Windows app ready for the Arm PC moment?</span></span></li>
-      <li><span class="k">Arm blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/laptops-and-desktops-blog/posts/building-a-woa-porting-agent-for-python-wheels">Building a Windows on Arm porting agent for Python wheels</a><span class="s">An AI-assisted workflow for porting Python packages to Windows on Arm</span></span></li>
-      <li><span class="k">Arm AI blog</span><span class="x"><a href="https://developer.arm.com/community/arm-community-blogs/b/ai-blog/posts/how-efficient-on-device-ai-can-make-smart-glasses-more-wearable">How efficient on-device AI can make smart glasses more wearable</a></span></li>
-      <li><span class="k">Microwaves &amp; RF</span><span class="x"><a href="https://www.mwrf.com/technologies/embedded/iot/article/55297002/tdk-sensei-11-myths-about-machine-learning-at-the-edge">11 myths about machine learning at the edge</a><span class="s">Article, from my time at TDK SensEI</span></span></li>
-      <li><span class="k">Medium</span><span class="x"><a href="https://medium.com/@michael_gamble/producing-code-7b61fffc1868">Producing Code</a><span class="s">On music, software, and spec-driven development with AI</span></span></li>
-      <li><span class="k">Arm Newsroom</span><span class="x"><a href="https://newsroom.arm.com/blog/edge-ai-development-automation">How to automate end-to-end ML for edge devices</a><span class="s">How TDK Qeexo automated machine learning for embedded devices</span></span></li>
-      <li><span class="k">Edge AI Foundation</span><span class="x"><a href="https://www.youtube.com/watch?v=qo0JTM6gaIE">tinyML AutoML tutorial with Qeexo</a><span class="s">Video tutorial</span></span></li>
-      <li><span class="k">Embedded World</span><span class="x">Roundtable panelist<span class="s">With leaders from GitHub, Alif Semiconductor and Arm</span></span></li>
-      <li><span class="k">Technology Week, Tokyo</span><span class="x">TDK AI Digital Transformation Strategy for Manufacturing<span class="s">Presenter</span></span></li>
-      <li><span class="k">Advisory</span><span class="x">Digital Watermarking Alliance<span class="s">Advisor on digital watermarking for AI</span></span></li>
-    </ul>
   </div>
 </section>
 
